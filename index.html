@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utah Valley Heating &amp; Cooling | HVAC in Pleasant Grove, UT</title>
+<meta name="description" content="Family owned and operated since 1991. Furnace and AC installation, maintenance, and 24/7 emergency HVAC repairs in Pleasant Grove and Utah County.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preload" as="image" href="img/hero-640.webp" type="image/webp" fetchpriority="high" media="(max-width: 859px)">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:.5rem;top:.5rem}
+.wrap{width:min(1120px,100% - 2rem);margin-inline:auto}
+.site-header{position:sticky;top:0;z-index:50;background:var(--hdr);color:var(--hdr-ink);border-bottom:1px solid var(--hdr-line)}
+.hdr{display:flex;align-items:center;gap:.75rem;min-height:68px;padding:.5rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:inherit;min-width:0;flex:0 1 auto}
+.brand img{height:46px;width:auto;max-width:150px;object-fit:contain;border-radius:var(--logo-r)}
+.brand span{font-family:var(--head);font-weight:700;font-size:1.05rem;line-height:1.15;white-space:nowrap}
+.nav{margin-left:auto;display:flex;align-items:center;gap:1.25rem}
+.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:.98rem}
+.nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.8rem 1.2rem;border-radius:var(--btn-r);font-weight:700;text-decoration:none;border:2px solid transparent;line-height:1.2;min-height:46px}
+.btn-primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn-ghost{background:transparent;color:inherit;border-color:currentColor}
+.hdr .btn{padding:.6rem .9rem;font-size:.95rem;white-space:nowrap}
+.menu{display:none;position:relative;margin-left:auto}
+.menu summary{list-style:none;cursor:pointer;border:2px solid currentColor;border-radius:8px;padding:.45rem .7rem;font-weight:700;min-height:44px;display:flex;align-items:center}
+.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;right:0;top:calc(100% + .5rem);background:var(--hdr);border:1px solid var(--hdr-line);border-radius:10px;padding:.5rem;min-width:210px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.menu nav a{color:inherit;text-decoration:none;padding:.7rem .8rem;border-radius:6px;font-weight:600}
+.hero{position:relative;background:var(--hero-bg);color:var(--hero-ink)}
+.hero-grid{display:grid;gap:1.5rem;padding:2rem 0 2.5rem}
+.hero h1{font-family:var(--head);font-size:clamp(2rem,6.5vw,3.6rem);line-height:1.08;margin:0 0 1rem;letter-spacing:var(--track)}
+.hero p.lead{font-size:1.12rem;margin:0 0 1.4rem;max-width:38rem}
+.eyebrow{display:inline-block;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:var(--eyebrow);margin:0 0 .8rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero figure{margin:0}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--img-r)}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0;padding:0;list-style:none}
+.badges li{border:1px solid var(--badge-line);border-radius:999px;padding:.25rem .8rem;font-size:.9rem;font-weight:600}
+section{padding:3rem 0}
+.alt{background:var(--alt)}
+h2{font-family:var(--head);font-size:clamp(1.6rem,4.5vw,2.4rem);line-height:1.15;margin:0 0 .6rem;letter-spacing:var(--track)}
+.sub{margin:0 0 1.6rem;max-width:44rem;color:var(--muted)}
+.cards{display:grid;gap:1rem;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--card-line);border-radius:var(--card-r);padding:1.25rem;border-top:4px solid var(--accent)}
+.card h3{font-family:var(--head);margin:0 0 .4rem;font-size:1.2rem}
+.card p{margin:0}
+.about{display:grid;gap:1.5rem}
+.gallery{display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--img-r)}
+.reviews{display:grid;gap:1rem}
+.review{background:var(--card);border:1px solid var(--card-line);border-radius:var(--card-r);padding:1.25rem;margin:0}
+.review blockquote{margin:0 0 .8rem;font-size:1.02rem}
+.review figcaption{font-weight:700}
+.stars{color:var(--star);letter-spacing:.1em;font-size:1rem;margin-bottom:.4rem}
+.areas{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0;list-style:none}
+.areas li{background:var(--card);border:1px solid var(--card-line);border-radius:999px;padding:.3rem .85rem;font-size:.95rem}
+.contact{background:var(--contact-bg);color:var(--contact-ink)}
+.contact a{color:inherit}
+.contact-grid{display:grid;gap:1.5rem}
+.contact h2{color:inherit}
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem}
+.contact dt{font-weight:700}
+.contact dd{margin:0}
+.big-phone{font-family:var(--head);font-size:clamp(1.6rem,5vw,2.2rem);font-weight:800;text-decoration:none;display:inline-block}
+footer{background:var(--ftr);color:var(--ftr-ink);padding:1.6rem 0;font-size:.92rem}
+footer a{color:inherit}
+.preview-note{margin:.6rem 0 0;opacity:.85;font-size:.85rem}
+.page-hero{background:var(--hero-bg);color:var(--hero-ink);padding:2.2rem 0}
+.page-hero h1{font-family:var(--head);font-size:clamp(1.9rem,6vw,3rem);margin:0 0 .5rem;line-height:1.1}
+.svc-detail{display:grid;gap:1.2rem}
+.svc-row{display:grid;gap:1rem;background:var(--card);border:1px solid var(--card-line);border-radius:var(--card-r);padding:1.2rem}
+.svc-row h2{font-size:1.4rem}
+@media (max-width: 859px){
+  .nav{display:none}
+  .menu{display:block}
+  .hdr .call-m{margin-left:auto}
+  .menu{margin-left:0}
+  .brand span{display:none}
+}
+@media (min-width: 860px){
+  .hdr .call-m{display:none}
+  .brand img{height:54px;max-width:190px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;padding:3.5rem 0 4rem;gap:3rem}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .about{grid-template-columns:1.2fr .8fr;align-items:start}
+  .gallery{grid-template-columns:repeat(3,1fr);gap:1rem}
+  .reviews{grid-template-columns:repeat(3,1fr)}
+  .contact-grid{grid-template-columns:1fr 1fr}
+  .svc-row{grid-template-columns:1fr}
+}
+@media (max-width: 360px){
+  .brand img{max-width:120px;height:40px}
+  .hdr .btn{padding:.55rem .7rem}
+}
+
+:root{--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--head:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--ink:#17202a;--bg:#fff;--link:#0b4f8a;--focus:#f28c28;--hdr:#0b0b0b;--hdr-ink:#fff;--hdr-line:#262626;--accent:#c2410c;--accent-ink:#fff;--hero-bg:#0f1720;--hero-ink:#fff;--eyebrow:#fb923c;--badge-line:#3b4a5a;--alt:#f3f6f8;--muted:#46535f;--card:#fff;--card-line:#dde3e8;--card-r:14px;--img-r:16px;--btn-r:10px;--logo-r:6px;--star:#b45309;--contact-bg:#0f1720;--contact-ink:#fff;--ftr:#0b0b0b;--ftr-ink:#e5e7eb;--track:-.01em}
+.hero .eyebrow{color:#fb923c}.hero figure img{border:4px solid #1f2a36}
+.card{border-top-color:#ea580c}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HVACBusiness", "name": "Utah Valley Heating and Cooling Inc.", "url": "https://ryankramer.github.io/utah-valley-heating-preview/", "telephone": "+13857875126", "image": "https://ryankramer.github.io/utah-valley-heating-preview/img/hero-960.webp", "address": {"@type": "PostalAddress", "streetAddress": "832 East 700 North", "addressLocality": "Pleasant Grove", "addressRegion": "UT", "postalCode": "84062", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Pleasant Grove"}, {"@type": "City", "name": "Provo"}, {"@type": "City", "name": "West Jordan"}, {"@type": "City", "name": "Santaquin"}, {"@type": "City", "name": "Orem"}, {"@type": "City", "name": "Payson"}, {"@type": "City", "name": "Sandy"}, {"@type": "City", "name": "Salem"}, {"@type": "City", "name": "Spanish Fork"}, {"@type": "City", "name": "Mapleton"}, {"@type": "City", "name": "Springville"}, {"@type": "City", "name": "Vineyard"}, {"@type": "City", "name": "Lindon"}, {"@type": "City", "name": "American Fork"}, {"@type": "City", "name": "Lehi"}, {"@type": "City", "name": "Highland"}, {"@type": "City", "name": "Saratoga Springs"}, {"@type": "City", "name": "Draper"}, {"@type": "City", "name": "South Jordan"}, {"@type": "City", "name": "Riverton"}, {"@type": "City", "name": "Alpine"}], "email": "troy.larkin.uvh@gmail.com", "openingHours": "Mo-Su 00:01-23:59", "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Residential HVAC Installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "HVAC Maintenance Services"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Emergency HVAC Repairs"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Indoor Air Quality Solutions"}}]}</script>
+</head><body class="uvh">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap hdr">
+<a class="brand" href="index.html"><img src="img/logo.webp" alt="Utah Valley Heating and Cooling Inc. logo" width="480" height="321"><span>Utah Valley Heating &amp; Cooling</span></a>
+<nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="reviews.html">Reviews</a><a href="index.html#contact">Contact</a><a class="btn btn-primary" href="tel:+13857875126">Call (385) 787-5126</a></nav>
+<a class="btn btn-primary call-m" href="tel:+13857875126" aria-label="Call Utah Valley Heating and Cooling Inc. at (385) 787-5126">Call</a>
+<details class="menu"><summary aria-label="Menu">Menu</summary><nav aria-label="Mobile"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="reviews.html">Reviews</a><a href="index.html#contact">Contact</a><a href="tel:+13857875126">Call (385) 787-5126</a></nav></details>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Pleasant Grove, UT · Family owned since 1991</p>
+<h1>Honest heating and cooling for Utah Valley homes</h1>
+<p class="lead">Utah Valley Heating and Cooling Inc. is family owned and operated since 1991, delivering reliable comfort solutions for homes large or small.</p>
+<div class="cta-row"><a class="btn btn-primary" href="tel:+13857875126">Call (385) 787-5126</a><a class="btn btn-ghost" href="services.html">See services</a></div>
+<ul class="badges"><li>Family owned since 1991</li><li>Insured</li><li>Emergency services 24/7</li></ul>
+</div><figure><picture><source type="image/webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1400.webp 1400w" sizes="(min-width: 860px) 520px, 100vw"><img src="img/hero-960.webp" alt="Furnace installed by Utah Valley Heating and Cooling" width="960" height="1280" fetchpriority="high" decoding="async"></picture></figure></div></section>
+<section id="services"><div class="wrap"><h2>Heating and cooling services</h2><p class="sub">Installation, maintenance, emergency repair, and indoor air quality for homes across Utah Valley.</p><div class="cards"><article class="card"><h3>Residential HVAC Installation</h3><p>Efficient, seamless setup of heating, ventilation, and air conditioning systems, tailored to your home for comfort and energy efficiency.</p></article><article class="card"><h3>HVAC Maintenance Services</h3><p>Regular inspections, tune-ups, and repairs that keep your system performing and extend the life of your equipment.</p></article><article class="card"><h3>Emergency HVAC Repairs</h3><p>Quick help for heating and cooling breakdowns, available 24/7, to restore comfort and safety in your home.</p></article><article class="card"><h3>Indoor Air Quality Solutions</h3><p>According to the EPA, indoor air can be 2-5 times more polluted than the air outdoors. Ask us about indoor air quality options for your home.</p></article></div><p style="margin-top:1.2rem"><a href="services.html">All services</a></p></div></section>
+<section class="alt" id="about"><div class="wrap about"><div><p class="eyebrow">About</p><h2>Family owned and operated since 1991</h2><p>We serve Pleasant Grove and nearby communities with trusted HVAC care. Our team handles air conditioning repair, furnace repair, heating installation, and HVAC maintenance to keep homeowners comfortable through every season.</p><p>We deliver reliable service, honest work, upfront pricing, and lasting comfort.</p></div><div><h3 style="font-family:var(--head);margin-top:0">Areas we serve</h3><ul class="areas"><li>Pleasant Grove</li><li>Provo</li><li>West Jordan</li><li>Santaquin</li><li>Orem</li><li>Payson</li><li>Sandy</li><li>Salem</li><li>Spanish Fork</li><li>Mapleton</li><li>Springville</li><li>Vineyard</li><li>Lindon</li><li>American Fork</li><li>Lehi</li><li>Highland</li><li>Saratoga Springs</li><li>Draper</li><li>South Jordan</li><li>Riverton</li><li>Alpine</li></ul></div></div></section>
+<section id="work"><div class="wrap"><h2>Our work</h2><p class="sub">Photos from Utah Valley Heating &amp; Cooling's own projects.</p><div class="gallery"><img src="img/g1.webp" alt="Furnace and ductwork installation" width="760" height="760" loading="lazy" decoding="async"><img src="img/g2.webp" alt="Outdoor AC condenser beside a home" width="760" height="760" loading="lazy" decoding="async"><img src="img/g3.webp" alt="Furnace and ductwork in a utility room" width="760" height="760" loading="lazy" decoding="async"><img src="img/g4.webp" alt="Wall-mounted ductless mini-split" width="760" height="760" loading="lazy" decoding="async"><img src="img/g5.webp" alt="Furnace installation with new venting" width="760" height="760" loading="lazy" decoding="async"><img src="img/g6.webp" alt="Outdoor AC condenser on a pad" width="760" height="760" loading="lazy" decoding="async"></div></div></section>
+<section class="alt" id="reviews"><div class="wrap"><h2>What your neighbors are saying</h2><p class="sub">Reviews shared on the current Utah Valley Heating and Cooling website.</p><div class="reviews"><figure class="review"><div class="stars" aria-label="5 star review">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>I highly recommend Utah Valley Heating &amp; Cooling! From start to finish, the experience was excellent. Their team was professional, friendly, knowledgeable, and genuinely cared about doing the job right. They showed up on time, took the time to explain everything, and made sure the work was done properly.</blockquote><figcaption>Frank McNeice</figcaption></figure><figure class="review"><div class="stars" aria-label="5 star review">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>I had these guys install a new furnace/air conditioning system at my residence and was impressed with the quality of their service. They were professional and knowledgeable and I would recommend Utah Valley Heating to friends and family</blockquote><figcaption>Richard Fisco</figcaption></figure><figure class="review"><div class="stars" aria-label="5 star review">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>Great experience with Utah Valley Heating and Cooling! The team was professional, responsive, and knowledgeable throughout the process. They made everything easy to understand and were great to work with.</blockquote><figcaption>Vasundhara Vaid</figcaption></figure></div><p style="margin-top:1.2rem"><a href="reviews.html">Read more reviews</a></p></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><p class="eyebrow">Get a free quote</p><h2>Need heating or cooling help?</h2><p>Call any time, day or night, or send an email to request a free quote.</p><div class="cta-row"><a class="btn btn-primary" href="tel:+13857875126">Call (385) 787-5126</a> <a class="btn btn-ghost" href="mailto:troy.larkin.uvh@gmail.com">Email us</a></div></div>
+<div><a class="big-phone" href="tel:+13857875126">(385) 787-5126</a><dl><dt>Phone</dt><dd><a href="tel:+13857875126">(385) 787-5126</a></dd><dt>Email</dt><dd><a href="mailto:troy.larkin.uvh@gmail.com">troy.larkin.uvh@gmail.com</a></dd><dt>Location</dt><dd>832 East 700 North, Pleasant Grove, UT 84062</dd><dt>Hours</dt><dd>Open 24/7, including emergency repairs</dd></dl></div></div></section>
+</main><footer><div class="wrap"><div>&copy; Utah Valley Heating and Cooling Inc. &middot; Pleasant Grove, UT &middot; <a href="tel:+13857875126">(385) 787-5126</a></div>
+<p class="preview-note">Preview by DynamicDuo LLC. This is a free redesign preview, not the business's live website.</p></div></footer>
+</body></html>
